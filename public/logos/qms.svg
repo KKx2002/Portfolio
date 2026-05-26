@@ -1,0 +1,10 @@
+<svg width="800" height="400" viewBox="0 0 800 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="400" fill="#FFFFFF"/>
+  <defs>
+    <linearGradient id="orangeYellow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F97316"/>
+      <stop offset="100%" style="stop-color:#FBBF24"/>
+    </linearGradient>
+  </defs>
+  <text x="400" y="280" font-family="Arial Black, sans-serif" font-size="220" font-weight="900" fill="url(#orangeYellow)" text-anchor="middle">QMS</text>
+</svg>

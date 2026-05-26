@@ -51,6 +51,18 @@ const DATA = {
   },
   work: [
     {
+      company: "Mistry",
+      href: "https://mistry.app",
+      badges: [],
+      location: "Hubli-Dharwad, India",
+      title: "Founder",
+      logoUrl: "/logos/mistry-icon.svg",
+      start: "Mar 2026",
+      end: "Present",
+      description:
+        "Building a construction materials e-commerce platform delivering cement, bricks, paint, sand & more to construction sites in 60 minutes. Features Pro membership with 30-day credit for contractors.",
+    },
+    {
       company: "EaseOps Technologies",
       href: "https://easeops.in",
       badges: [],
@@ -105,6 +117,37 @@ const DATA = {
   ],
   projects: [
     {
+      title: "Mistry",
+      href: "https://exquisite-gumdrop-0a1170.netlify.app/",
+      dates: "2025 - Present",
+      active: true,
+      description:
+        "Construction materials e-commerce platform delivering cement, bricks, paint, sand & more to construction sites in 60 minutes. Features trial packs and Pro membership with 30-day credit for contractors.",
+      technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "E-commerce"],
+      links: [],
+      image: "/logos/mistry.png",
+      stats: [
+        { label: "Delivery Time", value: "60 min" },
+        { label: "Product Categories", value: "10+" },
+        { label: "Pro Credit", value: "30 days" },
+      ],
+      screenshots: [
+        "/images/mistry/home.png",
+        "/images/mistry/category.png",
+        "/images/mistry/pro.png",
+        "/images/mistry/cart.png",
+      ],
+      features: [
+        "60-minute delivery to construction sites",
+        "Trial packs for quality testing",
+        "Pro membership with 30-day credit",
+        "COD, UPI & credit payment options",
+        "Live order tracking",
+        "No minimum order requirement",
+        "Authorized dealer sourcing",
+      ],
+    },
+    {
       title: "EaseAssets",
       href: "https://my.easeasset.app/dashboard",
       dates: "Nov 2025 - Present",
@@ -139,15 +182,15 @@ const DATA = {
       ],
     },
     {
-      title: "Quality KPI Dashboard",
+      title: "QMS",
       href: "#",
       dates: "Nov 2025 - Present",
       active: true,
       description:
-        "Automated quality indicator tracking with sampling sessions, compliance analytics, and trend sparklines. Covers 40+ NABH indicators.",
+        "Quality Management System with automated indicator tracking, sampling sessions, compliance analytics, and trend sparklines. Covers 40+ NABH indicators.",
       technologies: ["React", "TypeScript", "Recharts", "Tailwind CSS", "Analytics"],
       links: [],
-      image: "/images/kpi-dashboard.png",
+      image: "/logos/qms.svg",
       stats: [
         { label: "Quality Indicators", value: "40+" },
         { label: "Hospitals", value: "63+" },
